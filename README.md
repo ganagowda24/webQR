@@ -48,8 +48,8 @@ WEBQR/
 1. Clone the Repository
 
 
-git clone https://github.com/your-username/WebQR.git
-cd WebQR
+git clone https://github.com/ganagowda24/webQR.git
+cd webQR
 
 
 2. Create Virtual Environment (Optional but recommended)
